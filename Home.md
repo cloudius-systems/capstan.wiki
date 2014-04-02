@@ -1,1 +1,1 @@
-Welcome to the capstan wiki!
+* [[Capstan Installation]]
