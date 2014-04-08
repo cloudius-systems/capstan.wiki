@@ -12,7 +12,7 @@ $ source  $HOME/.profile
 ```
 3) Install capstan
 ```
-$ go get github.com/cloudius-systems/capstan/capstan
+$ go get github.com/cloudius-systems/capstan
 ```
 **On Linux**
 
@@ -34,5 +34,5 @@ $ source $HOME/.profile
 
 3) Install capstan
 ```
-$ go get github.com/cloudius-systems/capstan/capstan
+$ go get github.com/cloudius-systems/capstan
 ```
