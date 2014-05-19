@@ -36,3 +36,47 @@ $ source $HOME/.profile
 ```
 $ go get github.com/cloudius-systems/capstan
 ```
+
+**On Windows**
+
+Here is a movie to describe a instruction on Windows 8.1:
+
+[![Install capstan on Windows 8.1 ](http://img.youtube.com/vi/-k7SlS-2Ank/0.jpg)](https://www.youtube.com/watch?v=-k7SlS-2Ank)
+
+1) Download Git from following link.
+
+http://git-scm.com/download/win
+
+2) Install Git, with "Use Git from the Windows Command Prompt" option.
+
+3) Download Go Programming Language from following link.
+
+http://golang.org/doc/install
+
+4) Install Go Programming Language.
+
+5) Download VirtualBox from following link.
+
+https://www.virtualbox.org/wiki/Downloads
+
+6) Install VirtualBox.
+
+7) Open Control Panel, Select "System and Security" -> "System" -> "Advanced system settings" -> "Environment Variables".
+
+8) Select New on "User variables", input following values:
+```
+Variable name: Path
+Variable value: %USERPROFILE%\Go\bin;C:\Program Files\Oracle\VirtualBox
+```
+
+9) Select New on "User variables" again, input following values:
+```
+Variable name: GOPATH
+Variable value: %USERPROFILE%\Go
+```
+
+10) Open Command Prompt, run following command:
+```
+go get github.com/cloudius-systems/capstan
+```
+It will install capstan.
