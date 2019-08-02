@@ -1,11 +1,9 @@
 Cross compile Capstan for Linux, OS X, and Windows:
 
 ```
-$ goxc -arch="amd64" -os="darwin, linux, windows" -d=downloads/capstan -pv=`./scripts/version` xc
+$ env GOOS=linux GOARCH=amd64 go build -ldflags "-X main.VERSION=vx.y.z" -o linux/capstan
+$ env GOOS=darwin GOARCH=amd64 go build -ldflags "-X main.VERSION=vx.y.z" -o mac/capstan
+$ env GOOS=windows GOARCH=amd64 go build -ldflags "-X main.VERSION=vx.y.z" -o windows/capstan
 ```
 
-Upload binaries to Capstan S3 bucket:
-
-```
-$ s3cmd sync -P downloads/ s3://osv.capstan/
-```
+Upload binaries to Capstan Github release as assets.
