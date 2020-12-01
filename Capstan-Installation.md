@@ -24,6 +24,10 @@ $ source  $HOME/.profile
 ```
 $ go get github.com/cloudius-systems/capstan
 ```
+4) Build capstan
+```
+go build
+```
 **On Linux**
 
 1) Install required packages
@@ -45,6 +49,11 @@ $ source $HOME/.profile
 3) Install capstan
 ```
 $ go get github.com/cloudius-systems/capstan
+```
+```
+4) Build capstan
+```
+go build
 ```
 
 **On Windows**
