@@ -2,9 +2,9 @@
 
 Download and run Capstan for:
 
-* [Linux](https://github.com/cloudius-systems/capstan/releases/download/v0.4.0/capstan)
-* [Mac](https://github.com/cloudius-systems/capstan/releases/download/v0.4.0/darwin_capstan)
-* [Windows](https://github.com/cloudius-systems/capstan/releases/download/v0.4.0/capstan.exe)
+* [Linux](https://github.com/cloudius-systems/capstan/releases/latest/download/capstan)
+* [Mac](https://github.com/cloudius-systems/capstan/releases/latest/download/darwin_capstan)
+* [Windows](https://github.com/cloudius-systems/capstan/releases/latest/download/capstan.exe)
 
 ## Sources
 
