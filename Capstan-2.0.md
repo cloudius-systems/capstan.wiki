@@ -2,12 +2,12 @@ The objective is to simplify and clarify how the tool is supposed to be used and
 
 # Criticism
 - Confusion around 'capstan build' vs 'capstan package build'
-	- 1st method uses 'layered' image approach similar logically to traditonal Dockerfile-like style
+	- 1st method uses 'layered' image approach similar logically to traditional Dockerfile-like style
 - Obsolete S3 packages location
-        - Maybe just fix it
-        - Do not use the mikelangelo repo as it is really old
+	- Maybe just fix it
+	- Do not use the mikelangelo repo as it is really old
 - Obsolete openstack functionality
-        - Possibly replace it with more generic terraform-based approach
+	- Possibly replace it with more generic terraform-based approach
 
 # New Ideas
 - Retire 'capstan build' and leave/improve 'capstan package build' method as a single one
